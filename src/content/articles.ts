@@ -27,7 +27,7 @@ export type Article = {
 
 const agentSessions: Article = {
   slug: 'agent-sessions',
-  title: 'Preventing a half-dozen LLM sessions from wrecking your codebase',
+  title: 'Scaffolding your agentic environment over common LLM pitfalls',
   dek: 'The rules, hooks and handoff conventions that let Claude Code and Codex work on the same repositories at once without the code decaying.',
   published: '2026-10-21',
   tags: ['Claude Code', 'Codex', 'Multi-agent workflows', 'Code quality'],
